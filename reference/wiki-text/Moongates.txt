@@ -1,0 +1,288 @@
+Ultima III: Exodus
+Table of Contents
+Gameplay
+Walkthrough
+Table of Contents
+Gameplay
+Controls
+Characters
+Parties
+Magic
+Items
+Moongates
+Walkthrough
+Britain city and castle
+Sosaria
+Ambrosia
+Shortcuts and cheats
+Dungeons
+Dungeon of the Snake
+Mines of Morinia
+Town of Dawn
+Dardin's Pit
+Dungeon of Time
+Dungeon Doom
+Perinian Depths
+Dungeon of Fire
+Exodus Castle
+Appendices
+Sosarian Yellow Pages
+Enemies
+Versions
+Text transcript
+Second Quest
+Contents
+1 Understanding Moon Gates
+2 Moongate table
+3 Moon gates timetables
+3.1 Mainland
+3.2 Landlocked valley & Fire island
+3.3 Devil Guard & dungeon of Time
+The greatest transport are the hidden Moon Gates. Passing through a Moon Gate when it is active will teleport your Party to another location. Access to many glens of the old knowledge are restricted by the Moon Gates. No creature of the Dark can ever break through the wards that protect them. The coming and going of the Moon Gates is somehow related to the twin Moons, Trammel and Felucca, that grace the sky. The success of your quest may well hinge on you solving the ancient mystery of the Moon Gates.
+Understanding Moon Gates[edit | edit source]
+At the top of the screen, the phases of the twin moons, Trammel and Felucca, are represented by numerals as follows:
+0 |
+1 |
+2 |
+3 |
+4 |
+5 |
+6 |
+7
+ |
+New Moon |
+Crescent waxing |
+First Quarter |
+Gibbous waxing |
+Full Moon |
+Gibbous waning |
+Last Quarter |
+Crescent waning
+ |
+The phase of the left moon dictates the location where you may find a Moon Gate currently open and awaiting utilization by your party.  The phase of the right moon dictates the destination that you will end up in when you pass through the Moon Gate.  The right moon changes phases three times for every one phase change of the left moon.  This means every Moon Gate will lead to three particular destinations.  In a few select cases, it is possible for the phases of the moons to be identical (New Moon, Gibbous waxing, Full Moon, and Crescent waning).  During those moments, stepping into a Moon Gate will not transport you anywhere.
+Moongate table[edit | edit source]
+Moongate location |
+Moongate appearance |
+Destinations
+ |
+South-East of Montors
+ (Northwest corner of map, North of Moon)
+ |
+0. New moon
+ |
+(0), 1, 2
+ |
+Island of dungeon of Snake (east)
+ (Cave of Sol in the NES)
+ |
+1. Crescent waxing
+ |
+3, 4, 5
+ |
+Landlocked valley (Sosaria center)
+ |
+2. First quarter
+ |
+6, 7, 0
+ |
+West of Montors
+ |
+3. Gibbous waxing
+ |
+1, 2, (3)
+ |
+Landlocked valley (Sosaria center)
+ |
+4. Full moon
+ |
+(4), 5, 6
+ |
+Fire Island (near Castle Exodus)
+ |
+5. Gibbous waning
+ |
+7, 0, 1
+ |
+Devil Guard valley (Sosaria center)
+ |
+6. Last quarter
+ |
+2, 3, 4
+ |
+Valley of dungeon of Time
+ (Cave of Moon in the NES)
+ |
+7. Crescent waning
+ |
+5, 6, (7)
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/b/b7/Ultima_III_Sosaria_map.png]
+Moon gates timetables[edit | edit source]
+Moon Gates are a from of transportation. You can think of them as similar to train stations or airports. As such, it can be easier to understand how to travel if the "timetable" of each "moon station" is displayed separately.
+In the NES port, the "numbers" representing moon phases are replaced by actual moon icons. Note that they are mirrored with respect to the Earth's Moon. This is one of many hints throughout the series that suggests that the kingdom of Lord British is in the Southern hemisphere of its planet.
+Mainland[edit | edit source]
+Three moon gates (out of eight) can be accessed from Sosaria mainland. The one on Snake dungeon island ("Sol" in the NES) can be easily reached with a ship.
+These three moongates send the party to two more destinations: the landlocked valley and Fire island. On a return trip, they can be reached from three origins: Devil Guard valley, as well as the aforementioned landlocked valley and Fire island.
+Arrivals |
+Moon gate |
+Departures
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/7/70/U3_moon_NES5.png] (5)
+ Fire island |
+ SE of the Montors
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/0f/U3_moon_NES0.png] (0)
+  |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/49/U3_moon_NES1.png] (1)
+ Snake/Sol dungeon island
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/5/5a/U3_moon_NES2.png] (2)
+ Landlocked valley |
+[IMG://cdn.wikimg.net/en/strategywiki/images/5/5a/U3_moon_NES2.png] (2)
+ Landlocked valley
+ |
+Arrivals |
+Moon gate |
+Departures
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/49/U3_moon_NES1.png] (1)
+ Snake/Sol dungeon island |
+ W of the Montors
+[IMG://cdn.wikimg.net/en/strategywiki/images/6/6c/U3_moon_NES3.png] (3)
+  |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/49/U3_moon_NES1.png] (1)
+ Snake/Sol dungeon island
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/09/U3_moon_NES6.png] (6)
+ Devil Guard valley |
+[IMG://cdn.wikimg.net/en/strategywiki/images/5/5a/U3_moon_NES2.png] (2)
+ Landlocked valley
+ |
+Arrivals |
+Moon gate |
+Departures
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/6/6c/U3_moon_NES3.png] (3)
+ W of the Montors |
+ Snake/Sol dungeon island
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/49/U3_moon_NES1.png] (1)
+  |
+[IMG://cdn.wikimg.net/en/strategywiki/images/6/6c/U3_moon_NES3.png] (3)
+ W of the Montors
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/0f/U3_moon_NES0.png] (0)
+ SE of the Montors |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a3/U3_moon_NES4.png] (4)
+ Landlocked valley
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/7/70/U3_moon_NES5.png] (5)
+ Fire island |
+[IMG://cdn.wikimg.net/en/strategywiki/images/7/70/U3_moon_NES5.png] (5)
+ Fire island
+ |
+Landlocked valley & Fire island[edit | edit source]
+The landlocked valley and the Isle of Fire can be considered as hubs: there is nothing of interest, but the moon gates there allow to reach other areas. Most notably, the landlocked vally is linked to and from the valley of Devil Guard, and Fire Island is linked to and from the valley of the dungeon of Time.
+The moon gate on Fire Island allows to see Exodus Castle, but the party cannot reach it (unless you cheat using a glitch).
+Arrivals |
+Moon gate |
+Departures
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/09/U3_moon_NES6.png] (6)
+ Devil Guard valley |
+ Landlocked valley (N)
+[IMG://cdn.wikimg.net/en/strategywiki/images/5/5a/U3_moon_NES2.png] (2)
+  |
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/09/U3_moon_NES6.png] (6)
+ Devil Guard valley
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/6/6c/U3_moon_NES3.png] (3)
+ W of the Montors |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a7/U3_moon_NES7.png] (7)
+ Time/Moon dungeon valley
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/0f/U3_moon_NES0.png] (0)
+ SE of the Montors |
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/0f/U3_moon_NES0.png] (0)
+ SE of the Montors
+ |
+Arrivals |
+Moon gate |
+Departures
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/49/U3_moon_NES1.png] (1)
+ Snake/Sol dungeon island |
+ Landlocked valley (S)
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a3/U3_moon_NES4.png] (4)
+  |
+[IMG://cdn.wikimg.net/en/strategywiki/images/7/70/U3_moon_NES5.png] (5)
+ Fire island
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/09/U3_moon_NES6.png] (6)
+ Devil Guard valley |
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/09/U3_moon_NES6.png] (6)
+ Devil Guard valley
+ |
+The party's quest to explore the dungeon of Time ("cave of Moon" in the NES) can start from the island of Dungeon Snake ("cave of Sol" in the NES). The moon phases of interest are all odd numbers: 1, 5, 7.
+Arrivals |
+Moon gate |
+Departures
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a7/U3_moon_NES7.png] (7)
+ Time/Moon dungeon valley |
+ Fire island
+[IMG://cdn.wikimg.net/en/strategywiki/images/7/70/U3_moon_NES5.png] (5)
+  |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a7/U3_moon_NES7.png] (7)
+ Time/Moon dungeon valley
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a3/U3_moon_NES4.png] (4)
+ Landlocked valley |
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/0f/U3_moon_NES0.png] (0)
+ SE of the Montors
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/49/U3_moon_NES1.png] (1)
+ Snake/Sol dungeon island |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/49/U3_moon_NES1.png] (1)
+ Snake/Sol dungeon island
+ |
+Devil Guard & dungeon of Time[edit | edit source]
+On the way back from Devil Guard, the party can skip the landlocked valley and travel straight to the Sosarian mainland.
+Arrivals |
+Moon gate |
+Departures
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/5/5a/U3_moon_NES2.png] (2)
+ Landlocked valley |
+ Devil Guard valley
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/09/U3_moon_NES6.png] (6)
+  |
+[IMG://cdn.wikimg.net/en/strategywiki/images/5/5a/U3_moon_NES2.png] (2)
+ Landlocked valley
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a7/U3_moon_NES7.png] (7)
+ Time/Moon dungeon valley |
+[IMG://cdn.wikimg.net/en/strategywiki/images/6/6c/U3_moon_NES3.png] (3)
+ W of the Montors
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a3/U3_moon_NES4.png] (4)
+ Landlocked valley |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a3/U3_moon_NES4.png] (4)
+ Landlocked valley
+ |
+Arrivals |
+Moon gate |
+Departures
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/7/70/U3_moon_NES5.png] (5)
+ Fire island |
+ Time/Moon dungeon valley
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a7/U3_moon_NES7.png] (7)
+  |
+[IMG://cdn.wikimg.net/en/strategywiki/images/7/70/U3_moon_NES5.png] (5)
+ Fire island
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/5/5a/U3_moon_NES2.png] (2)
+ Landlocked valley |
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/09/U3_moon_NES6.png] (6)
+ Devil Guard valley
+ |
+Retrieved from "https://strategywiki.org/w/index.php?title=Ultima_III:_Exodus/Moongates&oldid=796211"

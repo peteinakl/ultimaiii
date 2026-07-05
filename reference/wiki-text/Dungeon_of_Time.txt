@@ -1,0 +1,131 @@
+Ultima III: Exodus
+Table of Contents
+Gameplay
+Walkthrough
+Table of Contents
+Gameplay
+Controls
+Characters
+Parties
+Magic
+Items
+Moongates
+Walkthrough
+Britain city and castle
+Sosaria
+Ambrosia
+Shortcuts and cheats
+Dungeons
+Dungeon of the Snake
+Mines of Morinia
+Town of Dawn
+Dardin's Pit
+Dungeon of Time
+Dungeon Doom
+Perinian Depths
+Dungeon of Fire
+Exodus Castle
+Appendices
+Sosarian Yellow Pages
+Enemies
+Versions
+Text transcript
+Second Quest
+[IMG://cdn.wikimg.net/en/strategywiki/images/thumb/b/b7/Ultima_III_Sosaria_map.png/256px-Ultima_III_Sosaria_map.png]The "G" marks the location of Dungeon of Time
+The Dungeon of Time is located in a small valley surrounded by mountains on an island, and it is accessible only through the Moongates. It conceals the Time Lord, that reveals information necessary to clear the game.
+In the 16-bit ports, the Mark of Fire in this dungeon is replaced by a third Mark of Kings. In the NES port, the Mark of Kings on floor 2 is replaced by another Mark of Fire.
+This dungeon is nameless in the original ports. It was named "Cave of Moon" in the NES version. External sources call it "Dungeon of Time", probably an abbreviation of "Dungeon of the Time Lord".
+Maps[edit | edit source]
+Legend:
+G = Gremlin (steals food)
+T = Trap
+W = Strange wind (blows out torches)
+ |
+X |
+= False wall
+ |
+Floor |
+Map |
+Notes
+ |
+Floor 1 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/7/7b/Ultima_III_Time_F1.png] |
+Sign 1: "Time awaits!"
+ H = Healing fountain
+ C = Cure poison fountain
+ |
+Floor 2 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/e/ef/Ultima_III_Time_F2.png] |
+Sign 2: "Gremlin gold!"
+ k = Mark of Kings (NES: Mark of Fire)
+ |
+Floor 3 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a8/Ultima_III_Time_F3.png] |
+Sign 3: "Golden center!"
+ |
+Floor 4 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/44/Ultima_III_Time_F4.png] |
+Sign 4: "Stair to heaven!"
+ H = Healing fountain
+ C = Cure poison fountain
+ |
+Floor 5 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/6/69/Ultima_III_Time_F5.png] |
+Sign 5: "Time runs short!"
+ |
+Floor 6 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/2/24/Ultima_III_Time_F6.png] |
+Sign 6: "Long march!"
+ |
+Floor 7 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/2/21/Ultima_III_Time_F7.png] |
+Sign 7: "Trap!"
+ D = Damage fountain
+ |
+Floor 8 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/9/93/Ultima_III_Time_F8.png] |
+Sign 8: "Very near now!"
+ ! = Lord of Time
+ i = Mark of Fire (16-bit ports: Mark of Kings)
+ k = Mark of Kings
+ H = Healing fountain
+ |
+Time Lord[edit | edit source]
+The Time Lord provides the party with vital information about your quest. They will find him on the eighth floor of the this dungeon.
+Spoiler
+Players are supposed to meet the Time Lord in order to complete the game. Actually, if you know already what he says (from a previous game or any guide), you can complete the game without exploring this dungeon.
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/4d/Ultima3_TimeLord_AMI.png]16-bit ports (Amiga & Atari ST). [IMG://cdn.wikimg.net/en/strategywiki/images/d/d1/Ultima3_TimeLord_NES.png]Ponycanyon ports (NES, etc.).
+Go to top
+Dardin's Pit
+Dungeon of Time
+Dungeon Doom
+Table of Contents
+Gameplay
+Controls
+Characters
+Parties
+Magic
+Items
+Moongates
+Walkthrough
+Britain city and castle
+Sosaria
+Ambrosia
+Shortcuts and cheats
+Dungeons
+Dungeon of the Snake
+Mines of Morinia
+Town of Dawn
+Dardin's Pit
+Dungeon of Time
+Dungeon Doom
+Perinian Depths
+Dungeon of Fire
+Exodus Castle
+Appendices
+Sosarian Yellow Pages
+Enemies
+Versions
+Text transcript
+Second Quest
+Retrieved from "https://strategywiki.org/w/index.php?title=Ultima_III:_Exodus/Dungeon_of_Time&oldid=799866"

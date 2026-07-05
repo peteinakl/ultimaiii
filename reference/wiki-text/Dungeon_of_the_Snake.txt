@@ -1,0 +1,133 @@
+Ultima III: Exodus
+Table of Contents
+Gameplay
+Walkthrough
+Table of Contents
+Gameplay
+Controls
+Characters
+Parties
+Magic
+Items
+Moongates
+Walkthrough
+Britain city and castle
+Sosaria
+Ambrosia
+Shortcuts and cheats
+Dungeons
+Dungeon of the Snake
+Mines of Morinia
+Town of Dawn
+Dardin's Pit
+Dungeon of Time
+Dungeon Doom
+Perinian Depths
+Dungeon of Fire
+Exodus Castle
+Appendices
+Sosarian Yellow Pages
+Enemies
+Versions
+Text transcript
+Second Quest
+[IMG://cdn.wikimg.net/en/strategywiki/images/thumb/b/b7/Ultima_III_Sosaria_map.png/256px-Ultima_III_Sosaria_map.png]The "D" marks the location of Dungeon Snake
+The Dungeon of the Snake is located on an island south-east of Britain (the Royal City) and north-east of Montor. It can be accessed by ship, but also using the Moongates. It is the only dungeon that conceals the Mark of Snake, therefore it is the only absolutely mandatory dungeon (even if you cheat to skip the Time Lord).
+It's the easiest dungeon, because it has the lowest number of traps; all in all, a good choice to begin with dungeon exploration. Most of its chests (21 out of 53, i.e. 40%) are on the top floor, where enemies are weaker. You can repeatedly loot this floor to quickly raise gold, before you start a proper exploraion of the seven dungeons.
+In the original ports, the dungeon is nameless. It was named "Cave of Sol" in the NES version. External sources named it "Dungeon of Snake", probably an abbreviation for "Dungeon of the Snake Mark".
+Port differences: in the NES, the Mark of Kings is replaced by the Mark of Fire.
+Maps[edit | edit source]
+Legend:
+G = Gremlin (steals food)
+T = Trap
+W = Strange wind (blows out torches)
+ |
+X |
+= False wall
+ |
+Floor |
+Map |
+Notes
+ |
+Floor 1 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/0d/Ultima_III_Clues_F1.png] |
+Sign 1: "Clues to follow!"
+ NES sign: "Cave of Sol"
+ C = Cure poison fountain
+ |
+Floor 2 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/2/23/Ultima_III_Clues_F2.png] |
+Sign 2: "<INSERT> cards into Exodus!"
+ NES sign: "Pray [at] the altar!"
+ |
+Floor 3 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/f/f5/Ultima_III_Clues_F3.png] |
+Sign 3: "<SEARCH> the shrines!"
+ NES sign: "Pray [at] the Shrines!"
+ |
+Floor 4 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/e/e7/Ultima_III_Clues_F4.png] |
+Sign 4: (n/a)
+ C = Poison fountain (no cure)
+ D = Damage fountain
+ |
+Floor 5 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/4a/Ultima_III_Clues_F5.png] |
+Sign 5: "Don't drink!"
+ P = Poison fountain
+ |
+Floor 6 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/0e/Ultima_III_Clues_F6.png] |
+Sign 6: "Don't drink!"
+ H = Healing fountain
+ C = Cure poison fountain
+ |
+Floor 7 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a4/Ultima_III_Clues_F7.png] |
+Sign 7: "Gremlins!"
+ H = Healing fountain
+ C = Cure poison fountain
+ D = Damage fountain
+ P = Poison fountain
+ |
+Floor 8 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/d/df/Ultima_III_Clues_F8.png] |
+Sign 8: "Windy gold!"
+ s = Mark of Snake
+ k = Mark of Kings (NES: Mark of Fire)
+ D = Damage fountain
+ |
+Go to top
+Dungeons
+Dungeon of the Snake
+Mines of Morinia
+Table of Contents
+Gameplay
+Controls
+Characters
+Parties
+Magic
+Items
+Moongates
+Walkthrough
+Britain city and castle
+Sosaria
+Ambrosia
+Shortcuts and cheats
+Dungeons
+Dungeon of the Snake
+Mines of Morinia
+Town of Dawn
+Dardin's Pit
+Dungeon of Time
+Dungeon Doom
+Perinian Depths
+Dungeon of Fire
+Exodus Castle
+Appendices
+Sosarian Yellow Pages
+Enemies
+Versions
+Text transcript
+Second Quest
+Retrieved from "https://strategywiki.org/w/index.php?title=Ultima_III:_Exodus/Dungeon_of_the_Snake&oldid=799725"

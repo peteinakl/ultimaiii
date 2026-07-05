@@ -1,0 +1,639 @@
+Ultima III: Exodus
+Table of Contents
+Gameplay
+Walkthrough
+Table of Contents
+Gameplay
+Controls
+Characters
+Parties
+Magic
+Items
+Moongates
+Walkthrough
+Britain city and castle
+Sosaria
+Ambrosia
+Shortcuts and cheats
+Dungeons
+Dungeon of the Snake
+Mines of Morinia
+Town of Dawn
+Dardin's Pit
+Dungeon of Time
+Dungeon Doom
+Perinian Depths
+Dungeon of Fire
+Exodus Castle
+Appendices
+Sosarian Yellow Pages
+Enemies
+Versions
+Text transcript
+Second Quest
+Contents
+1 General observations
+1.1 Party order
+2 Party trios
+2.1 Traditional — Healers — Alternate
+2.2 Three balanced parties
+2.3 Three unbalanced parties
+2.4 Three thematic parties (NES)
+2.5 Three monochromatic parties (NES)
+3 Artwork Parties (Computer)
+3.1 Profession Artwork Party
+3.2 Theme Artwork Party
+3.3 Race Artwork Party
+4 Single parties
+4.1 Clerics & Wizards only
+4.2 Japanese cover party (NES)
+General observations[edit | edit source]
+Characters earn experience according to the number of enemies that each one defeats. Therefore, a character with limited attack abilities will earn less experience than a character with good offensive abilities.
+Characters can be divided into three groups based on this observation:
+Strong physical attackers, who can equip the best weapons (6): Fighter, Barbarian, Lark, Paladin, Ranger, Thief
+Strong magical attackers, who can cast mass-destruction spells (2): Wizard, Cleric
+Weak attackers, who can equip low-level weapons and cast low-level spells (3): Illusionist, Alchemist, Druid
+In general, a party should include:
+A destroyer (Cleric or Wizard), who can cast mass-destruction spells;
+A natural healer (Cleric or Druid), who can cast healing spells since the beginning of the game;
+A second healer (Paladin, Illusionist, Ranger), who can learn healing spells during the game;
+A dodger (Thief, Alchemist, Barbarian, Illusionist, Ranger), who can avoid most traps in the dungeons;
+A first attacker (Barbarian, Lark, Paladin, Fighter), who can use the best weapons;
+A second attacker (any of the above 4 plus Ranger, Thief and Wizard), who still has good attack abilities.
+Well, these are six, but you can only have four characters in your party. This means that you should choose characters that fill two positions.
+Party order[edit | edit source]
+The frontman in the party should be the character with the highest dexterity; he/she will dodge most traps in the dungeons.
+The second character should be one who can only use short-ranged weapons; otherwise, in battle he will waste turns moving forward, and will earn less experience. As an alternative, a character with strong armor can fit this position, too.
+Third comes the character who lacks the requirements to be the fourth one; that's all.
+The best physical attacker should be the last; at battle start, he will be behind the limited short-ranged attacker, and can support him/her.
+Party trios[edit | edit source]
+In order to use all character classes, you have two options: (1) change the party formation when you reset the game and continue the same game, or (2) play three games to use all eleven classes extensively. This section describes significant trios of parties.
+Traditional — Healers — Alternate[edit | edit source]
+The traditional team puts together all the classes that were already featured in Ultima 1 and Ultima 2.
+The healers team is good for beginners. If you create all its characters with Wisdom=20 (plus Int=20 for the Ranger), every character will be able to cast Sanctu/Heal since the game start. Surprisingly, the Illusionist results in a powerful melee fighter, thanks to her dexterity bonus.
+The alternate team is more challenging than the previous two, as it has limited healing and no mass-destruction spells. The fact that three characters can use black magic does not compensate.
+ |
+Traditional team |
+Healers team |
+Alternate team
+ |
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a0/Ultima3_AMI_sprite_thief.png] 1. Thief
+[IMG://cdn.wikimg.net/en/strategywiki/images/6/66/Ultima3_AMI_sprite_cleric-druid.png] 2. Cleric
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/43/Ultima3_AMI_sprite_wizard-alcmt-ilsnt.png] 3. Wizard
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a3/Ultima3_AMI_sprite_ftr-pldn-brbrn.png] 4. Fighter
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/43/Ultima3_AMI_sprite_wizard-alcmt-ilsnt.png] 1. Illusionist
+[IMG://cdn.wikimg.net/en/strategywiki/images/6/66/Ultima3_AMI_sprite_cleric-druid.png] 2. Cleric
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/09/Ultima3_AMI_sprite_ranger.png] 3. Ranger
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a3/Ultima3_AMI_sprite_ftr-pldn-brbrn.png] 4. Paladin
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/43/Ultima3_AMI_sprite_wizard-alcmt-ilsnt.png] 1. Alchemist
+[IMG://cdn.wikimg.net/en/strategywiki/images/6/66/Ultima3_AMI_sprite_cleric-druid.png] 2. Druid
+[IMG://cdn.wikimg.net/en/strategywiki/images/8/8a/Ultima3_AMI_sprite_lark.png] 3. Lark
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a3/Ultima3_AMI_sprite_ftr-pldn-brbrn.png] 4. Barbarian
+ |
+1. Destroyer:
+ |
+Wizard, Cleric |
+Cleric |
+-
+ |
+2. Healer:
+ |
+Cleric |
+Cleric, Paladin |
+Druid
+ |
+3. 2nd healer:
+ |
+Wizard |
+Illusionist, Ranger |
+-
+ |
+4. Dodger:
+ |
+Thief |
+Illusionist |
+Alchemist
+ |
+5. Attacker:
+ |
+Thief |
+Paladin |
+Barbarian
+ |
+6. 2nd attacker:
+ |
+Fighter |
+Ranger |
+Lark
+ |
+(Repeller:)
+ |
+Wizard |
+Ranger |
+Alchemist, Lark, Druid
+ |
+(No magic:)
+ |
+Thief, Fighter |
+- |
+Barbarian
+ |
+(Weakling:)
+ |
+- |
+Illusionist |
+Alchemist, Druid
+ |
+Three balanced parties[edit | edit source]
+Here's a set of three equally balanced parties that allow to use all the 11 different characters in just three games. This outfit also allows to get four different sprites in each party in the versions before the NES one.
+[IMG://cdn.wikimg.net/en/strategywiki/images/thumb/8/8b/Ultima3_parties_Amiga.png/300px-Ultima3_parties_Amiga.png]
+ |
+Team 1 |
+Team 2 |
+Team 3
+ |
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/43/Ultima3_AMI_sprite_wizard-alcmt-ilsnt.png] 1. Illusionist
+[IMG://cdn.wikimg.net/en/strategywiki/images/6/66/Ultima3_AMI_sprite_cleric-druid.png] 2. Cleric
+[IMG://cdn.wikimg.net/en/strategywiki/images/8/8a/Ultima3_AMI_sprite_lark.png] 3. Lark
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a3/Ultima3_AMI_sprite_ftr-pldn-brbrn.png] 4. Fighter
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/43/Ultima3_AMI_sprite_wizard-alcmt-ilsnt.png] 1. Alchemist
+[IMG://cdn.wikimg.net/en/strategywiki/images/6/66/Ultima3_AMI_sprite_cleric-druid.png] 2. Cleric
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/09/Ultima3_AMI_sprite_ranger.png] 3. Ranger
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a3/Ultima3_AMI_sprite_ftr-pldn-brbrn.png] 4. Barbarian
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a0/Ultima3_AMI_sprite_thief.png] 1. Thief
+[IMG://cdn.wikimg.net/en/strategywiki/images/6/66/Ultima3_AMI_sprite_cleric-druid.png] 2. Druid
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/43/Ultima3_AMI_sprite_wizard-alcmt-ilsnt.png] 3. Wizard
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a3/Ultima3_AMI_sprite_ftr-pldn-brbrn.png] 4. Paladin
+ |
+1. Destroyer:
+ |
+Cleric |
+Cleric |
+Wizard
+ |
+2. Healer:
+ |
+Cleric |
+Cleric |
+Druid
+ |
+3. 2nd healer:
+ |
+Illusionist |
+Ranger |
+Paladin
+ |
+4. Dodger:
+ |
+Illusionist |
+Alchemist |
+Thief
+ |
+5. Attacker:
+ |
+Lark |
+Barbarian |
+Paladin
+ |
+6. 2nd attacker:
+ |
+Fighter |
+Ranger |
+Thief
+ |
+(Repeller:)
+ |
+Lark |
+Alchemist |
+Wizard
+ |
+(No magic:)
+ |
+Fighter |
+Barbarian |
+Thief
+ |
+(Weakling:)
+ |
+Illusionist |
+Alchemist |
+Druid
+ |
+Three unbalanced parties[edit | edit source]
+A party that does not include at least either a Cleric or a Wizard has very slim chances to pass a specific point in the game, and thus to complete the game at all, unless they buy some Sands of Time. Said this, the weakest possible party that can still beat the game would be the following.
+Illusionist
+Alchemist
+Druid
+Wizard
+Vice versa, many strong parties are possible. One of the strongest is:
+Thief (top dexterity)
+Cleric (top healing magic)
+Wizard (top offensive magic)
+either Barbarian or Paladin or Lark (best weapons and either good dexterity or some healing magic)
+Therefore, the following is a set of three very unbalanced teams. The Wizard is featured in two parties.
+ |
+Strong |
+Physical |
+Challenge
+ |
+ |
+1. Thief
+ 2. Cleric
+ 3. Wizard
+ 4. Paladin
+ |
+1. Barbarian
+ 2. Fighter
+ 3. Lark
+ 4. Ranger
+ |
+1. Illusionist
+ 2. Druid
+ 3. Alchemist
+ 4. Wizard
+ |
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif][IMG://cdn.wikimg.net/en/strategywiki/images/1/19/Ultima_III_character_priest.gif]
+[IMG://cdn.wikimg.net/en/strategywiki/images/e/ee/Ultima_III_character_wizard.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif]
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif]
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif][IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif]
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/f/ff/Ultima_III_character_illusionist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/6/6e/Ultima_III_character_druid.gif]
+[IMG://cdn.wikimg.net/en/strategywiki/images/2/22/Ultima_III_character_alchemist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/e/ee/Ultima_III_character_wizard.gif]
+ |
+1. Destroyer:
+ |
+Wizard, Cleric |
+- |
+Wizard
+ |
+2. Healer:
+ |
+Cleric |
+- |
+Druid
+ |
+3. 2nd healer:
+ |
+Paladin |
+Ranger |
+Illusionist
+ |
+4. Dodger:
+ |
+Thief |
+Barbarian |
+Alchemist, Illusionist
+ |
+5. Attacker:
+ |
+Paladin |
+Barbarian, Lark |
+-
+ |
+6. 2nd attacker:
+ |
+Thief |
+Fighter |
+-
+ |
+(Repeller:)
+ |
+Wizard |
+Lark |
+Alchemist, Druid
+ |
+(No magic:)
+ |
+Thief |
+Barbarian, Fighter |
+-
+ |
+(Weakling:)
+ |
+- |
+- |
+Illusionist, Alchemist, Druid
+ |
+Three thematic parties (NES)[edit | edit source]
+In the NES version, four characters are Female by default (sex is pre-determined with the class). Four other characters are Dwarves by default. The four remaining classes can all use black magic. These are three parties already.
+ |
+Girl Power |
+Dwarf Nation |
+Dark Boys
+ |
+ |
+1. Illusionist
+ 2. Cleric
+ 3. Paladin
+ 4. Lark
+ |
+1. Thief
+ 2. Cleric
+ 3. Fighter
+ 4. Barbarian
+ |
+1. Alchemist
+ 2. Druid
+ 3. Wizard
+ 4. Ranger
+ |
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/f/ff/Ultima_III_character_illusionist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/1/19/Ultima_III_character_priest.gif]
+[IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif]
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif][IMG://cdn.wikimg.net/en/strategywiki/images/1/19/Ultima_III_character_priest.gif]
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif]
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/2/22/Ultima_III_character_alchemist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/6/6e/Ultima_III_character_druid.gif]
+[IMG://cdn.wikimg.net/en/strategywiki/images/e/ee/Ultima_III_character_wizard.gif][IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif]
+ |
+1. Destroyer:
+ |
+Cleric |
+Cleric |
+Wizard
+ |
+2. Healer:
+ |
+Cleric |
+Cleric |
+Druid
+ |
+3. 2nd healer:
+ |
+Illusionist, Paladin |
+- |
+Ranger
+ |
+4. Dodger:
+ |
+Illusionist |
+Thief |
+Alchemist
+ |
+5. Attacker:
+ |
+Lark |
+Barbarian |
+Ranger
+ |
+6. 2nd attacker:
+ |
+Paladin |
+Fighter |
+-
+ |
+(Repeller:)
+ |
+Lark |
+- |
+All 4
+ |
+(No magic:)
+ |
+- |
+Thief, Fighter,
+ Barbarian |
+-
+ |
+(Weakling:)
+ |
+Illusionist |
+- |
+Druid, Alchemist
+ |
+Girl Power is a strong party: they have three healers and two physical attackers. Dwarf Nation has very limited magic, and is reminiscent of the "physical party" described in the section above. Dark Boys is a party that attacks mainly with fireballs instead of using weapons; unfortunately, MP run out quickly.
+Three monochromatic parties (NES)[edit | edit source]
+In the NES version, each character class has a different sprite. Each sprite has a main color: red, pink or blue. Adding a Cleric to the three red characters, you get four somewhat balanced parties. The main difference between the three is that the Pink party has more healing skills and the Blue party has less.
+ |
+Pink party |
+Red party |
+Blue party
+ |
+ |
+1. Illusionist
+ 2. Cleric
+ 3. Paladin
+ 4. Barbarian
+ |
+1. Thief
+ 2. Cleric
+ 3. Ranger
+ 4. Lark
+ |
+1. Alchemist
+ 2. Druid
+ 3. Wizard
+ 4. Fighter
+ |
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/f/ff/Ultima_III_character_illusionist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/1/19/Ultima_III_character_priest.gif]
+[IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif]
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif][IMG://cdn.wikimg.net/en/strategywiki/images/1/19/Ultima_III_character_priest.gif]
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif]
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/2/22/Ultima_III_character_alchemist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/6/6e/Ultima_III_character_druid.gif]
+[IMG://cdn.wikimg.net/en/strategywiki/images/e/ee/Ultima_III_character_wizard.gif][IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif]
+ |
+1. Destroyer:
+ |
+Cleric |
+Cleric |
+Wizard
+ |
+2. Healer:
+ |
+Cleric |
+Cleric |
+Druid
+ |
+3. 2nd healer:
+ |
+Illusionist, Paladin |
+Ranger |
+Wizard
+ |
+4. Dodger:
+ |
+Illusionist |
+Thief |
+Alchemist
+ |
+5. Attacker:
+ |
+Barbarian |
+Lark |
+Fighter
+ |
+6. 2nd attacker:
+ |
+Paladin |
+Ranger, Thief |
+-
+ |
+(Repeller:)
+ |
+- |
+Ranger, Lark |
+Alchemist, Druid, Wizard
+ |
+(No magic:)
+ |
+Barbarian |
+Thief |
+Fighter
+ |
+(Weakling:)
+ |
+Illusionist |
+- |
+Alchemist, Druid
+ |
+Artwork Parties (Computer)[edit | edit source]
+The manual (computer version) shows artwork examples of races and professions to help with player immersion. These include direct examples of the adventurers: Bobbit Alchemist (female), Bobbit Wizard (male), Elf Paladin (male), Elf Illusionist (female), Fuzzy Thief (male), Fuzzy Druid (female), Human Ranger (male), Human Cleric (female), Dwarf Fighter (male), Elf Lark (female) and Human Barbarian (male). Parties can be made from those characters based on profession, theme and race.
+Profession Artwork Party[edit | edit source]
+The best professions (based on race stats) shown in the artwork is the Fuzzy Thief (male), Fuzzy Druid (female), Human Ranger (male) and Dwarf Fighter (male). This gives a solid party with two characters who can heal. The Druid can cast damage spells or throw daggers if you want her in the back line.
+Theme Artwork Party[edit | edit source]
+Dividing the males and females in the artwork gives two strong parties. The males can veer from the profession party and use the Human Barbarian (steal and disarm), Elf Paladin, Bobbit Wizard while keeping the Human Ranger. The females are a bit more restricted (only containing 5 characters) but can include a straight Human Cleric and a Fuzzy Druid for healing while the Bobbit Alchemist (steal and disarm) and Elf Lark supplement sorcery spells.
+Race Artwork Party[edit | edit source]
+The artwork gives 2 Bobbits, 2 Fuzzys, 3 Elfs, 3 Humans and 1 Dwarf. The Fuzzy/Bobbit party includes an Thief (steal and disarm), Druid, Wizard and Alchemist which will be low on healing but a fun combination. The 3 Elves should include the Dwarf Fighter to shun for a funny party with an Illusionist (steal and disarm), Paladin and Lark with plenty of healing and low sorcery (Dwarves don't like sorcery). The 3 Humans need a Bobbit Wizard to pick on for a strong party with a Ranger, Cleric and Barbarian (steal and disarm) for an almost classic party pick.
+Single parties[edit | edit source]
+Clerics & Wizards only[edit | edit source]
+Unlike later RPGs, the Cleric and the Wizard have the same endurance as any other character. Together with their strong healing skills and offensive magic, they are rather powerful. A party of two Wizards and two Clerics works well in this video game!
+ |
+1. Cleric
+ 2. Cleric
+ 3. Wizard
+ 4. Wizard
+ |
+1. Destroyer:
+ |
+All 4
+ |
+2. Healer:
+ |
+Cleric-1, Cleric-2
+ |
+3. 2nd healer:
+ |
+-
+ |
+4. Dodger:
+ |
+-
+ |
+5. Attacker:
+ |
+Wizard-1, Wizard-2
+ |
+6. 2nd attacker:
+ |
+Cleric-1, Cleric-2
+ |
+(Repeller:)
+ |
+Wizard-1, Wizard-2
+ |
+(No magic:)
+ |
+-
+ |
+(Weakling:)
+ |
+-
+ |
+Japanese cover party (NES)[edit | edit source]
+[IMG://cdn.wikimg.net/en/strategywiki/images/thumb/e/ec/Ultima_III_Exodus_box_NES.jpg/320px-Ultima_III_Exodus_box_NES.jpg]The original US cover depicted the enemy, Exodus, because the possible characters were too many to be all represented on the cover (11 classes times 5 races times 2 sexes = 110 possible characters), and a selection could have been a spoiler or misleading. Not so the Japanese NES cover, that selected four characters. Let's examine such party.
+ |
+1. Thief (DEX)
+ 2. Illusionist (WIS)
+ 3. Fighter (STR)
+ 4. Wizard (INT)
+ |
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif][IMG://cdn.wikimg.net/en/strategywiki/images/f/ff/Ultima_III_character_illusionist.gif]
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/e/ee/Ultima_III_character_wizard.gif]
+ |
+1. Destroyer:
+ |
+Wizard
+ |
+2. Healer:
+ |
+Illusionist
+ |
+3. 2nd healer:
+ |
+Wizard
+ |
+4. Dodger:
+ |
+Thief
+ |
+5. Attacker:
+ |
+Fighter
+ |
+6. 2nd attacker:
+ |
+Thief
+ |
+(Repeller:)
+ |
+Wizard
+ |
+(No magic:)
+ |
+Thief, Fighter
+ |
+(Weakling:)
+ |
+Illusionist
+ |
+All in all, this team has limited healing (the Illusionist is the main healer!) and limited physical attack (the Fighter has limited dexterity).
+The Illusionist should start with high enough Wisdom to cast a healing spell; her initial attributes should be Str=5, Dex=20, Int=5, Wis=20; although the Illusionist is a class oriented towards Dexterity, being a Bobit would allow her to use decent healing magic. After all, the main dodger of this party is the Thief (suggested: Elf with Str=15, Dex=25, Int=5, Wis=5).
+The Fighter should better have improved dexterity, or he will miss enemies too often; an Elf or Dwarf with initial attributes Str=15, Dex=25, Int=5, Wis=5 would make him as strong and dexterous as possible.
+The Wizard never leaves any doubt: a Fuzzy with initial attributes Str=5, Dex=15, Int=25, Wis=5. After your first visit to Ambrosia, he will be able to cast mass-destruction spells and a little bit of Healing spells.
+Go to top
+Characters
+Parties
+Magic
+Table of Contents
+Gameplay
+Controls
+Characters
+Parties
+Magic
+Items
+Moongates
+Walkthrough
+Britain city and castle
+Sosaria
+Ambrosia
+Shortcuts and cheats
+Dungeons
+Dungeon of the Snake
+Mines of Morinia
+Town of Dawn
+Dardin's Pit
+Dungeon of Time
+Dungeon Doom
+Perinian Depths
+Dungeon of Fire
+Exodus Castle
+Appendices
+Sosarian Yellow Pages
+Enemies
+Versions
+Text transcript
+Second Quest
+Retrieved from "https://strategywiki.org/w/index.php?title=Ultima_III:_Exodus/Parties&oldid=1112386"

@@ -1,0 +1,341 @@
+Ultima III: Exodus
+Table of Contents
+Gameplay
+Walkthrough
+Table of Contents
+Gameplay
+Controls
+Characters
+Parties
+Magic
+Items
+Moongates
+Walkthrough
+Britain city and castle
+Sosaria
+Ambrosia
+Shortcuts and cheats
+Dungeons
+Dungeon of the Snake
+Mines of Morinia
+Town of Dawn
+Dardin's Pit
+Dungeon of Time
+Dungeon Doom
+Perinian Depths
+Dungeon of Fire
+Exodus Castle
+Appendices
+Sosarian Yellow Pages
+Enemies
+Versions
+Text transcript
+Second Quest
+Contents
+1 Enemies
+1.1 Land enemies
+1.2 Sea enemies
+1.3 Special enemies
+2 Combat strategies
+2.1 Battle strategy
+2.2 NES battle strategy
+2.3 NES field strategy
+3 Gallery
+Enemies[edit | edit source]
+In computer ports, enemies with different names but the same sprites are functionally identical.
+The NES version features less "enemy names", but many more different sprites; enemies with different sprites also have slightly different attributes (e.g. ghouls are slightly more powerful than skeletons). "Lv." refers to the characters level at which the enemies start appearing in the NES port.
+Land enemies[edit | edit source]
+Sprite |
+Names |
+HP |
+Exp |
+NES names |
+NES HP |
+Lv. |
+Notes
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/c/c0/Ultima3_AMI_enemy1_orc.png] |
+Orc
+Goblin
+Troll |
+30-44 |
+3 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/d/db/Ultima3_NES_enemy1_goblin.png] Goblin
+ [IMG://cdn.wikimg.net/en/strategywiki/images/e/e9/Ultima3_NES_enemy1_orc.png] Orc |
+48-62 |
+1 |
+Weak against the wizard spell "Repond" (A)
+(NES "Repel": effective when weapons are low).
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/af/Ultima3_AMI_enemy2_skeleton.png] |
+Skeleton
+Ghoul
+Zombie |
+50-64 |
+4 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/5/51/Ultima3_NES_enemy2_skeleton.png] Skeleton
+ [IMG://cdn.wikimg.net/en/strategywiki/images/0/0e/Ultima3_NES_enemy2_ghoul.png] Ghoul |
+80-94 |
+1 |
+Weak against the cleric spell "Pontori" (A)
+(NES "Undead": effective when weapons are low).
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a0/Ultima3_AMI_sprite_thief.png] |
+Thief
+Brigand
+Cutpurse |
+ |
+5 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/5/5b/Ultima3_NES_enemy3_thief.png] Thief
+ [IMG://cdn.wikimg.net/en/strategywiki/images/1/13/Ultima3_NES_enemy3_brigand.png] Brigand |
+128-142 |
+3 |
+They steal unequipped weapons and armors.
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/8/88/Ultima3_AMI_enemy3_giant.png] |
+Giant
+Titan
+Golem |
+80-94 |
+6 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/c/c5/Ultima3_NES_enemy3_giant.png] Giant
+[IMG://cdn.wikimg.net/en/strategywiki/images/6/62/Ultima3_NES_enemy3_titan.png] Titan
+[IMG://cdn.wikimg.net/en/strategywiki/images/5/54/Ultima3_NES_enemy3_golem.png] Golem |
+112-126 |
+3 |
+-
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/c/cc/Ultima3_AMI_enemy4_daemon.png] |
+Daemon
+Gargoyle
+Mane |
+135-149 |
+8 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/3/34/Ultima3_NES_enemy5_daemon.png] Daemon
+[IMG://cdn.wikimg.net/en/strategywiki/images/c/c5/Ultima3_NES_enemy5_gargoyle.png] Gargoyle
+ [IMG://cdn.wikimg.net/en/strategywiki/images/5/57/Ultima3_NES_enemy5_mane.png] Mane |
+180-194 |
+5 |
+Magic flash attack.
+In the NES port, Daemons cast poisonous flash,
+but Manes and Gargoyles use no magic.
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a3/Ultima3_AMI_sprite_ftr-pldn-brbrn.png] |
+Fighter |
+ |
+8 |
+- |
+- |
+- |
+-
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/43/Ultima3_AMI_sprite_wizard-alcmt-ilsnt.png] |
+Wizard |
+ |
+10 |
+- |
+- |
+- |
+Magic flash attack.
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/2/2b/Ultima3_AMI_enemy5_bradle.png] |
+Bradle
+ Snatch
+ Pincher |
+144-158 |
+10 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/e/e2/Ultima3_NES_enemy7_bradle.png] Bradle
+ [IMG://cdn.wikimg.net/en/strategywiki/images/c/c1/Ultima3_NES_enemy7_snatch.png] Snatch |
+192-205 |
+7 |
+Poisonous bite.
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/e/e4/Ultima3_AMI_enemy6_dragon.png] |
+Dragon
+ Wyvern
+ Griffon |
+228-242 |
+15 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/f/f8/Ultima3_NES_enemy9_dragon.png] Dragon
+ [IMG://cdn.wikimg.net/en/strategywiki/images/8/8d/Ultima3_NES_enemy9_wyvern.png] Wyvern
+ [IMG://cdn.wikimg.net/en/strategywiki/images/2/24/Ultima3_NES_enemy9_griffon.png] Griffon |
+224 |
+9 |
+Magic flash & fireball attacks.
+They shoot fireballs before combat (not NES port).
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/44/Ultima3_AMI_enemy7_devil.png] |
+Devil
+ Balron
+ Orcus |
+180-194 |
+20 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/5/55/Ultima3_NES_enemy7_devil.png] Devil
+ [IMG://cdn.wikimg.net/en/strategywiki/images/e/e4/Ultima3_NES_enemy7_balron.png] Balron |
+224 |
+9 |
+Poisonous flash attack.
+ |
+Sea enemies[edit | edit source]
+Sprite |
+Names |
+HP |
+Exp. |
+NES names |
+NES HP |
+Lv. |
+Notes
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/2/2f/U3_enemyS1_ship.png]
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a0/Ultima3_AMI_sprite_thief.png] |
+Pirate ship
+Pirate |
+144-158 |
+5-8 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/5/5a/Ultima3_NES_enemyS1_pirateship.png] Pirate ship
+[IMG://cdn.wikimg.net/en/strategywiki/images/5/5c/Ultima3_NES_enemyS1_pirate.png] Pirate |
+150-164 |
+5 |
+They fire cannons before combat (not NES port).
+Fight and defeat them to obtain a ship.
+ 5 exp. on computers, 8 on NES
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/3/33/U3_enemyS2_serpent.png] |
+Sea serpent |
+195-206 |
+15 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/a/a4/Ultima3_NES_enemyS2_serpent.png] Sea serpent |
+224-238 |
+5 |
+They shoot fireballs in combat.
+They drop nothing.
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/f/f8/U3_enemyS3_manowar.png] |
+Man-O-War |
+145-154 |
+20 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/0/00/Ultima3_NES_enemyS3_manowar.png] Man-O-War |
+240-254 |
+9 |
+They attack with magic and poison.
+They drop nothing.
+ |
+Special enemies[edit | edit source]
+Sprite |
+Names |
+HP |
+Exp. |
+NES names |
+NES HP |
+Lv. |
+Notes
+ |
+ |
+Horse
+(Ambrosian) |
+ |
+6 |
+N/A |
+N/A |
+N/A |
+Encounter in Ambrosia only, near the Shrine of Strength.
+ |
+ |
+Grass |
+ |
+2 |
+N/A |
+N/A |
+N/A |
+Encounter on Fire Island only.
+Indistinguishable from normal grass, virtually invisible.
+ |
+ |
+Chest |
+ |
+4 |
+N/A |
+N/A |
+N/A |
+Encounter in Exodus' Castle only.
+ |
+ |
+Floor |
+ |
+3 |
+Floor |
+43 |
+N/A |
+Encounter in Exodus' Castle only.
+Indistinguishable from normal floor, virtually invisible.
+ |
+Combat strategies[edit | edit source]
+Battle strategy[edit | edit source]
+Put your enemies in a square formation, so that characters with ranged weapons are in the back row. This way, two characters gang up against one enemy.
+Fighting from pirate ship is not convenient: enemy spawning rate is lower, so you will spend much more food.
+NES battle strategy[edit | edit source]
+Put your characters in a vertical row and attack one enemy at a time with ranged weapons.
+Capture a pirate ship, then fight the enemies along the coast: the water between the ship and the land will give you tactical advantage. In fact, enemies will queue on the plank, and attack you only one by one. Counter-attack with ranged weapons.
+NES field strategy[edit | edit source]
+The enemies are always leveled to your party experience level. In other words, gaining levels increases the characters HP only, but it also makes stronger enemies appear, and they have stronger overall attributes. In order to gain levels, characters have to gain experience and then talk to Lord British. You can choose to gain experience and wait before talking to the King.
+At the beginning of the game, raise experience and gold using the rank A spells, that wipe out weak enemies, but don't raise level. Keep doing this until you collect enough money for all the following:
+Blowguns (PC: bows) from the weapons dealers;
+Enough gold to max out the WIS of your Cleric or the INT of your Wizard at the Shrines in Ambrosia;
+A certain amount of Gems and Powder.
+When you collect all this, talk to Lord British and he'll raise your characters to Level 5. This means 500 HP more for your characters and pirate ships sailing the seas. Now you can travel to Ambrosia and raise your other attributes.
+Gallery[edit | edit source]
+The following images are scans from the manual.
+			[IMG://cdn.wikimg.net/en/strategywiki/images/0/06/Ultima_III_enemy_orc.png]
+Orc, goblin, troll
+			[IMG://cdn.wikimg.net/en/strategywiki/images/3/36/Ultima_III_enemy_skeleton.png]
+Skeleton, ghoul, zombie
+			[IMG://cdn.wikimg.net/en/strategywiki/images/0/01/Ultima_III_enemy_giant.png]
+Giant, titan, golem
+			[IMG://cdn.wikimg.net/en/strategywiki/images/0/06/Ultima_III_enemy_gargoyle.png]
+Daemon, gargoyle, manes
+			[IMG://cdn.wikimg.net/en/strategywiki/images/5/54/Ultima_III_enemy_pirates.png]
+Pirates
+			[IMG://cdn.wikimg.net/en/strategywiki/images/d/d1/Ultima_III_enemy_sea_serpent.png]
+Sea serpent
+			[IMG://cdn.wikimg.net/en/strategywiki/images/a/a0/Ultima_III_enemy_man-o-war.png]
+Man-o-war
+			[IMG://cdn.wikimg.net/en/strategywiki/images/3/3c/Ultima_III_enemy_pincher.png]
+Pincher, snatches, bradles
+			[IMG://cdn.wikimg.net/en/strategywiki/images/4/42/Ultima_III_enemy_dragon.png]
+Dragon, wyvern, griffin
+			[IMG://cdn.wikimg.net/en/strategywiki/images/3/36/Ultima_III_enemy_devil.png]
+Devil, balron, orcus
+Go to top
+Items
+Enemies
+Walkthrough
+Table of Contents
+Gameplay
+Controls
+Characters
+Parties
+Magic
+Items
+Moongates
+Walkthrough
+Britain city and castle
+Sosaria
+Ambrosia
+Shortcuts and cheats
+Dungeons
+Dungeon of the Snake
+Mines of Morinia
+Town of Dawn
+Dardin's Pit
+Dungeon of Time
+Dungeon Doom
+Perinian Depths
+Dungeon of Fire
+Exodus Castle
+Appendices
+Sosarian Yellow Pages
+Enemies
+Versions
+Text transcript
+Second Quest
+Retrieved from "https://strategywiki.org/w/index.php?title=Ultima_III:_Exodus/Enemies&oldid=798984"

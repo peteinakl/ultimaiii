@@ -1,0 +1,378 @@
+Ultima III: Exodus
+Table of Contents
+Gameplay
+Walkthrough
+Table of Contents
+Gameplay
+Controls
+Characters
+Parties
+Magic
+Items
+Moongates
+Walkthrough
+Britain city and castle
+Sosaria
+Ambrosia
+Shortcuts and cheats
+Dungeons
+Dungeon of the Snake
+Mines of Morinia
+Town of Dawn
+Dardin's Pit
+Dungeon of Time
+Dungeon Doom
+Perinian Depths
+Dungeon of Fire
+Exodus Castle
+Appendices
+Sosarian Yellow Pages
+Enemies
+Versions
+Text transcript
+Second Quest
+Contents
+1 Weapons
+2 Armor
+3 Items
+3.1 Purchasable items
+3.2 Key items
+3.3 Key item locations
+Weapons[edit | edit source]
+Ranged weapons give a great tactical advantage, because only few enemies can attack from the distance; furthermore, they can be used for both melee and ranged combat. Subsequently, most melee weapons are of secondary importance.
+Computer
+ name |
+NES
+ name |
+Price |
+Shops |
+Range |
+Wielders
+ |
+Dagger |
+Dagger |
+5 |
+any |
+ranged/melee[1] |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif] [IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif][IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif][IMG://cdn.wikimg.net/en/strategywiki/images/f/ff/Ultima_III_character_illusionist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/1/19/Ultima_III_character_priest.gif][IMG://cdn.wikimg.net/en/strategywiki/images/6/6e/Ultima_III_character_druid.gif][IMG://cdn.wikimg.net/en/strategywiki/images/2/22/Ultima_III_character_alchemist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/e/ee/Ultima_III_character_wizard.gif]
+ |
+Mace |
+Mace |
+30 |
+any |
+melee |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif] [IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif][IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif][IMG://cdn.wikimg.net/en/strategywiki/images/f/ff/Ultima_III_character_illusionist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/1/19/Ultima_III_character_priest.gif][IMG://cdn.wikimg.net/en/strategywiki/images/6/6e/Ultima_III_character_druid.gif]
+ |
+Sling |
+Sling |
+60 |
+any |
+ranged |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif] [IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif][IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif]
+ |
+Bow |
+Blowgun |
+350 |
+any |
+ranged |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif] [IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif][IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif]
+ |
++2 Bow |
+Bow |
+1050 |
+Dawn |
+ranged |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif] [IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif]
+ |
++4 Bow |
+Silver bow |
+6550 |
+Dawn |
+ranged |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif]
+ |
+Exotic
+weapon |
+Mystic
+sword |
+0 |
+n/a |
+melee |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif] [IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif][IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif][IMG://cdn.wikimg.net/en/strategywiki/images/f/ff/Ultima_III_character_illusionist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/1/19/Ultima_III_character_priest.gif][IMG://cdn.wikimg.net/en/strategywiki/images/6/6e/Ultima_III_character_druid.gif][IMG://cdn.wikimg.net/en/strategywiki/images/2/22/Ultima_III_character_alchemist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/e/ee/Ultima_III_character_wizard.gif]
+ |
+Weapons of secondary importance
+ |
+Axe |
+Axe |
+125 |
+any |
+melee |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif] [IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif][IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif]
+ |
+Sword |
+Sword |
+200 |
+any |
+melee |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif] [IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif][IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif]
+ |
+2-H sword |
+Spear |
+250 |
+any |
+melee |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif] [IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif]
+ |
++2 Axe |
+Broad axe |
+400 |
+Dawn |
+melee |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif] [IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif]
+ |
++2 Sword |
+Iron sword |
+800 |
+Dawn |
+melee |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif] [IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif]
+ |
+Gloves |
+Gloves |
+1200 |
+Dawn |
+melee |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif]
+ |
++4 Axe |
+Halberd |
+2700 |
+Dawn |
+melee |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif]
+ |
++4 Sword |
+Sun sword |
+4550 |
+Dawn |
+melee |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif]
+ |
+↑ A dagger can be used continuously as a regular melee weapon, but it may be used once as a ranged weapon. Once it is used as a ranged weapon, it is lost.
+Armor[edit | edit source]
+Computer
+name |
+NES
+name |
+Price |
+Wearers
+ |
+Cloth |
+Cloth |
+75 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/1/19/Ultima_III_character_priest.gif][IMG://cdn.wikimg.net/en/strategywiki/images/f/ff/Ultima_III_character_illusionist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif][IMG://cdn.wikimg.net/en/strategywiki/images/6/6e/Ultima_III_character_druid.gif][IMG://cdn.wikimg.net/en/strategywiki/images/2/22/Ultima_III_character_alchemist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/e/ee/Ultima_III_character_wizard.gif]
+ |
+Leather |
+Leather |
+195 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/1/19/Ultima_III_character_priest.gif][IMG://cdn.wikimg.net/en/strategywiki/images/f/ff/Ultima_III_character_illusionist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif]
+ |
+Chain |
+Bronze |
+575 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/1/19/Ultima_III_character_priest.gif]
+ |
+Plate |
+Iron |
+2500 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif]
+ |
++2 Chain |
+Steel |
+6130 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif]
+ |
++2 Plate |
+Dragon |
+8250 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif]
+ |
+Exotic |
+Mystic |
+0 |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/46/Ultima_III_character_fighter.gif][IMG://cdn.wikimg.net/en/strategywiki/images/a/a1/Ultima_III_character_ranger.gif][IMG://cdn.wikimg.net/en/strategywiki/images/9/97/Ultima_III_character_paladin.gif][IMG://cdn.wikimg.net/en/strategywiki/images/1/19/Ultima_III_character_priest.gif][IMG://cdn.wikimg.net/en/strategywiki/images/f/ff/Ultima_III_character_illusionist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/8/81/Ultima_III_character_barbarian.gif][IMG://cdn.wikimg.net/en/strategywiki/images/c/c9/Ultima_III_character_thief.gif][IMG://cdn.wikimg.net/en/strategywiki/images/0/0a/Ultima_III_character_lark.gif][IMG://cdn.wikimg.net/en/strategywiki/images/6/6e/Ultima_III_character_druid.gif][IMG://cdn.wikimg.net/en/strategywiki/images/2/22/Ultima_III_character_alchemist.gif][IMG://cdn.wikimg.net/en/strategywiki/images/e/ee/Ultima_III_character_wizard.gif]
+ |
+Dungeons & Dragons rules apply:
+The Fighter is the only profession who can use every weapon and every armor;
+The Ranger is the only profession who can use sorcery and heavy armor;
+Any other profession that can use Sorcery can only wear cloth armor;
+Any other profession with Steal&Disarm skills can only wear leather and cloth armor.
+Items[edit | edit source]
+Purchasable items[edit | edit source]
+Computer Name |
+NES Name |
+Price |
+Description
+ |
+Torches |
+Torches |
+5 for 30 |
+Illuminates dungeons for a short period of time.
+ |
+Keys |
+Magic Key |
+50 |
+Unlocks locked doors.
+ |
+Gem |
+Gem |
+70 |
+View a map of the overworld or dungeon level.
+ |
+Powder |
+Sands of Time |
+90 |
+Stops the time for everybody but you for a short period of time.
+ |
+Horse |
+Horse |
+4 for 800 |
+Travel swiftly when outdoors.
+ |
+Food |
+Food |
+1 |
+Your party must stock up on food to avoid starving and losing health.
+ |
+- |
+Tent |
+100 |
+The party rests. Every character gets back 100 HitPoints.
+ |
+Key items[edit | edit source]
+Note that it is sufficient to explore three Dungeons to collect all the four Marks and meet the Lord of Time.
+Computer Name |
+NES Name |
+Location |
+Description
+ |
+Mark of Snake |
+Snake |
+Dungeon of the Snake |
+This mark is required to get past the large snake that blocks the entrance to Exodus' Castle.
+ |
+Mark of Force |
+Force |
+Dungeon of Doom
+ Dungeon of Fire |
+With this mark, your party members will be able to walk across barriers without dying.
+ |
+Mark of Fire |
+Fire |
+Dungeon of Time
+ 3 more dungeons |
+This mark will allow you to walk on lava without receiving damage.
+ |
+Mark of Kings |
+King |
+Dungeon of Time
+ Dungeon of the Snake
+ 3 more dungeons |
+This mark will allow your party (and the monsters, too) to reach levels above five. Remember that a higher level means stronger monsters.
+ |
+Lord of Time |
+Time Lord |
+Dungeon of Time |
+He tells you the correct order to use the four Cards.
+ |
+Death Card |
+Death |
+Shrine of Wisdom |
+One of four cards required for the end of the game.
+ |
+Sol Card |
+Sol |
+Shrine of Dexterity |
+One of four cards required for the end of the game.
+ |
+Love Card |
+Love |
+Shrine of Strength |
+One of four cards required for the end of the game.
+ |
+Moons Card |
+Moons |
+Shrine of Intelligence |
+One of four cards required for the end of the game.
+ |
+NES-only items:
+NES Name |
+Location |
+Description
+ |
+Gold Pick |
+Dawn |
+Partially replaces the "Dig" command: use it to dig for the "Mystic Armor".
+ |
+Silver Pick |
+Cave of Death
+ (Dardin's Pit) |
+Partially replaces the "Dig" command: use it to dig for the "Mystic Sword".
+ |
+Silver Horn |
+Yew |
+Replaces the "Yell" command (and the word "Evocare"): repels the "Great Earth Serpent" that guards the entrance to Exodus' Castle.
+ |
+Flower |
+Ambrosia |
+Give it to Sherry to receive a Heart Compass.
+ |
+Compass Heart |
+Royal City |
+Use it and your party will be instantly teleported back to Lord British's royal castle. If the party is on a ship, the ship will be teleported to the nearby shore.
+ |
+Key item locations[edit | edit source]
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/42/Spoilers_icon.png]
+ |
+Spoiler warning! This section of the article contains spoilers, or hints about the game's storyline or progression. You might want to skip down to the next heading if you do not want facts about the game's storyline or plot revealed to you.
+ |
+[IMG://cdn.wikimg.net/en/strategywiki/images/4/40/Ultima_III_Yew_Horn.png]
+Silver Horn (NES)
+Yew; learn the "Pray" command in the temple to the North.
+[IMG://cdn.wikimg.net/en/strategywiki/images/d/d2/Ultima_III_Dardin_F8.png]
+Silver Pick (NES)
+Level 8 of the Cave of Death; open the chest in the South-West corner.
+Go to top
+Magic
+Items
+Enemies
+Table of Contents
+Gameplay
+Controls
+Characters
+Parties
+Magic
+Items
+Moongates
+Walkthrough
+Britain city and castle
+Sosaria
+Ambrosia
+Shortcuts and cheats
+Dungeons
+Dungeon of the Snake
+Mines of Morinia
+Town of Dawn
+Dardin's Pit
+Dungeon of Time
+Dungeon Doom
+Perinian Depths
+Dungeon of Fire
+Exodus Castle
+Appendices
+Sosarian Yellow Pages
+Enemies
+Versions
+Text transcript
+Second Quest
+Retrieved from "https://strategywiki.org/w/index.php?title=Ultima_III:_Exodus/Items&oldid=1135034"
