@@ -68,14 +68,18 @@ export class CreateMode {
         y += 10;
       });
       y += 6;
-      s.text(`POINTS LEFT: ${this.pointsLeft}`, 24, y, this.pointsLeft === 0 ? 5 : 1); y += 12;
-      s.text('ARROWS TO ADJUST, ENTER WHEN DONE', 24, y, 11);
+      s.text(`POINTS LEFT: ${this.pointsLeft}`, 24, y, this.pointsLeft === 0 ? 5 : 2); y += 12;
+      s.text(this.pointsLeft === 0
+        ? 'ENTER) SEAL THY FATE'
+        : 'ARROWS ADJUST - SPEND ALL, THEN ENTER', 24, y, this.pointsLeft === 0 ? 5 : 11);
     }
 
+    if (this.notice) s.centerText(this.notice, 204, 10);
     s.centerText('ESC) ABANDON', 220, 11);
   }
 
   onKey(key, raw) {
+    this.notice = null;
     if (key === 'ESC') { this.game.popMode(); return; }
     switch (this.step) {
       case 'name': this.keyName(key, raw); break;
@@ -121,15 +125,21 @@ export class CreateMode {
       if (this.pointsLeft > 0 && this.alloc[k] < Math.min(25, caps[k])) this.alloc[k]++;
     } else if (key === 'LEFT' || key === '-') {
       if (this.alloc[k] > 5) this.alloc[k]--;
-    } else if (key === 'ENTER' && this.pointsLeft === 0) {
+    } else if (key === 'ENTER') {
+      if (this.pointsLeft > 0) {
+        this.notice = `SPEND ALL THY POINTS! ${this.pointsLeft} REMAIN.`;
+        return;
+      }
+      if (this.reg.chars.length >= MAX_ROSTER) {
+        this.notice = 'THE REGISTER IS FULL! T)ERMINATE SOMEONE FIRST.';
+        return;
+      }
       const ch = newCharacter({
         name: this.name, sex: this.sex, race: this.race, cls: this.cls,
         ...this.alloc,
       });
-      if (this.reg.chars.length < MAX_ROSTER) {
-        this.reg.chars.push(ch);
-        saveRegister(this.reg);
-      }
+      this.reg.chars.push(ch);
+      saveRegister(this.reg);
       this.game.popMode();
     }
   }

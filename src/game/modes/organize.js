@@ -44,6 +44,7 @@ export class OrganizeMode {
       s.centerText(formed ? `PARTY OF ${formed} STANDS READY` : 'NO PARTY IS FORMED', 180, formed ? 5 : 11);
       s.centerText('UP TO FOUR MAY MARCH TOGETHER.', 196, 11);
       s.centerText('CREATE SEVERAL, THEN F)ORM THY BAND.', 206, 11);
+      if (this.notice) s.centerText(this.notice, 166, 10);
       return;
     }
 
@@ -74,10 +75,17 @@ export class OrganizeMode {
       else { this.view = 'menu'; this.picked = []; }
       return;
     }
+    this.notice = null;
     if (this.view === 'menu') {
       switch (key) {
         case 'E': this.view = 'register'; break;
-        case 'C': g.pushMode(new CreateMode(g, this.reg)); break;
+        case 'C':
+          if (this.reg.chars.length >= 20) {
+            this.notice = 'THE REGISTER IS FULL! T)ERMINATE SOMEONE.';
+            break;
+          }
+          g.pushMode(new CreateMode(g, this.reg));
+          break;
         case 'F': this.view = 'form'; this.cursor = 0; this.picked = []; break;
         case 'D': {
           const save = loadGame();
