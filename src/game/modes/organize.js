@@ -42,6 +42,8 @@ export class OrganizeMode {
       items.forEach((t, i) => s.centerText(t, 70 + i * 14, 1));
       const formed = this.reg.party.length;
       s.centerText(formed ? `PARTY OF ${formed} STANDS READY` : 'NO PARTY IS FORMED', 180, formed ? 5 : 11);
+      s.centerText('UP TO FOUR MAY MARCH TOGETHER.', 196, 11);
+      s.centerText('CREATE SEVERAL, THEN F)ORM THY BAND.', 206, 11);
       return;
     }
 

@@ -18,6 +18,11 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, directory=ROOT, **kwargs)
 
+    def end_headers(self):
+        # never let browsers cache modules — stale code confuses playtesting
+        self.send_header('Cache-Control', 'no-store')
+        super().end_headers()
+
     def do_POST(self):
         if self.path != '/shot':
             self.send_error(404)

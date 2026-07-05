@@ -17,7 +17,7 @@ export class TitleMode {
     this.game.screen.lines = [];
   }
 
-  resume() { this.notice = null; }
+  resume() { this.notice = null; this.soloWarned = false; }
 
   draw() {
     const s = this.game.screen;
@@ -54,6 +54,12 @@ export class TitleMode {
       const reg = loadRegister();
       if (reg.party.length === 0) {
         this.notice = 'FIRST ORGANIZE A PARTY, STRANGER!';
+        return;
+      }
+      // going out short-handed is legal but rarely wise — ask twice
+      if (reg.party.length < 4 && !this.soloWarned) {
+        this.soloWarned = true;
+        this.notice = `ONLY ${reg.party.length} STAND READY! J AGAIN TO GO, O TO ADD MORE.`;
         return;
       }
       g.state = newGameState(partyMembers(reg));
