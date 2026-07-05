@@ -2,9 +2,11 @@
 
 **A complete, winnable, from-scratch recreation of the 1983 classic that invented the party-based RPG — running in your browser in ~7,000 lines of dependency-free vanilla JavaScript.**
 
-No frameworks. No build step. No game engine. No original assets or data — every tile, glyph, map and line of code was made new for this project, reconstructed from period documentation. Open `index.html`, form a party of four, and go destroy a half-demon mainframe.
+No frameworks. No build step. No game engine. No original assets or data — every tile, glyph, map and line of code was made new for this project, reconstructed from period documentation. Form a party of four and go destroy a half-demon mainframe.
 
-<!-- Live build: run `tools/deploy.sh` and link the Cloudflare Pages URL here -->
+### ▶ [Play it now — ultimaiii.pages.dev](https://ultimaiii.pages.dev/)
+
+*All you need is a keyboard. Press `?` in-game for help.*
 
 | | |
 |---|---|
@@ -38,6 +40,8 @@ uppercase voice — as readable modern JavaScript, both as a playable tribute
 and as a code study of how much game fits in how little machinery.
 
 ## Playing
+
+Play online at **[ultimaiii.pages.dev](https://ultimaiii.pages.dev/)**, or run it locally:
 
 ```sh
 python3 tools/devserver.py 8471     # any static file server works
