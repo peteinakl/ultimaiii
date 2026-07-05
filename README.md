@@ -1,65 +1,143 @@
-# EXODUS — an Ultima III tribute
+# ⚔️ EXODUS — an Ultima III tribute
 
-A from-scratch, browser-playable tribute to **Ultima III: Exodus** (Origin Systems, 1983).
-Vanilla JavaScript + Canvas, zero dependencies, no build step. All code, pixel art, maps
-and text were created new for this project, reconstructed from fan documentation — no
-original game assets or data files are used.
+**A complete, winnable, from-scratch recreation of the 1983 classic that invented the party-based RPG — running in your browser in ~7,000 lines of dependency-free vanilla JavaScript.**
 
-## Play
+No frameworks. No build step. No game engine. No original assets or data — every tile, glyph, map and line of code was made new for this project, reconstructed from period documentation. Open `index.html`, form a party of four, and go destroy a half-demon mainframe.
+
+<!-- Live build: run `tools/deploy.sh` and link the Cloudflare Pages URL here -->
+
+| | |
+|---|---|
+| ![Sosaria overworld](docs/screenshots/sosaria.png) | ![Tactical combat](docs/screenshots/combat.png) |
+| ![First-person dungeon](docs/screenshots/dungeon.png) | ![The town of Britain](docs/screenshots/britain.png) |
+
+## Why Ultima III?
+
+*Ultima III: Exodus* (Origin Systems, 1983) is one of the most influential
+video games ever shipped. It was years ahead of its time, and its skeleton is
+still visible inside almost every RPG made since:
+
+- **The party.** Not one adventurer — four, each with their own race, class,
+  stats, spellbook and inventory, marching as a band. The party-based RPG as
+  we know it starts here.
+- **The battle screen.** Bump into a monster and the game cuts to a separate
+  tactical map where every character acts individually. That single design
+  decision became the spine of *Dragon Quest*, *Final Fantasy*, and four
+  decades of JRPGs — their creators drew directly from Ultima's template.
+- **The world model.** A scrolling tile overworld with line-of-sight, towns
+  you enter as places (with shopkeepers, guards, gossip and crime), and
+  first-person 3D dungeons below — three interlocking scales of world, in
+  64 kilobytes, in 1983.
+- **The simulation flourishes.** Two moons whose real phases drive a network
+  of teleport gates. A town that only exists when both moons are dark. Food
+  that runs out. Guards that remember. A quest you assemble from rumors
+  rather than a checklist.
+
+This project rebuilds that game — its geography, its systems, its terse
+uppercase voice — as readable modern JavaScript, both as a playable tribute
+and as a code study of how much game fits in how little machinery.
+
+## Playing
 
 ```sh
-python3 tools/devserver.py 8471     # or: python3 -m http.server 8471
+python3 tools/devserver.py 8471     # any static file server works
 open http://localhost:8471/
 ```
 
-## How to win (spoilers, obviously)
+Press **O** to create characters and form a party of four, **J** to journey
+onward, and **?** at any time for the full key reference and quest counsel.
+**Q** saves on the overworld. The character register persists separately from
+the save, like the original's player disk.
 
-1. **Organize a party** of four (O on the title screen), then Journey onward.
-2. Fight monsters for gold and XP; **Lord British** (castle, center-east) raises
-   your levels — but past level 5 only with the **Mark of Kings**.
-3. Buy gear in towns; the magic arms of **Dawn** appear in the great southern
-   forest only when both moons are new (0,0).
-4. Brave the **dungeons** and touch the glowing rods to earn the four Marks:
-   Kings, Fire, Force and Snake (bring torches).
-5. Defeat pirates at sea to win a **frigate**; sail into the **whirlpool** to
-   reach Ambrosia. OFFER gold at the four shrines to grow strong; SEARCH them
-   for the four **Cards**: Love, Sol, Moons, Death.
-6. PRAY at the **Circle of Light in Yew** to learn the word EVOCARE.
-7. DIG up the **exotic weapons** (isle near Fawn) and **exotic armour**
-   (isle east of Grey). Only exotics bite in the final halls.
-8. Sail to the **Isle of Fire** (southwest), YELL the word at the Great Earth
-   Serpent, cross the lava with the Mark of Fire, brave the fields with the
-   Mark of Force, and reach the machine at the heart of **Castle Exodus**.
-9. INSERT the cards in the right order. The Time Lord (bottom of the Dungeon
-   of Time, reachable only by moongate) knows it. So does history.
+Everything is one keystroke, in the original's style:
 
-## Keys
+```
+ARROWS move/turn   A attack    C cast      E enter     F fire cannons
+G get chest        I torch     K/D climb   P peer gem  R/W equip
+T talk & shop      U unlock    X dismount  Y yell      Z stats
+O other: typed words — PRAY, BRIBE, DIG, SEARCH, OFFER, INSERT
+```
 
-Classic single-keystroke commands:
+## What's in the box
 
-| | | | |
-|---|---|---|---|
-| Arrows: move/turn | SPACE: pass | A: attack | B: (board by walking on) |
-| C: cast | D: descend | E: enter | F: fire cannons |
-| G: get chest | I: ignite torch | J: join gold | K: klimb |
-| M: modify order | N: negate time | O: other (PRAY/BRIBE/DIG/SEARCH/OFFER/INSERT) | P: peer at gem |
-| Q: quit & save | R: ready weapon | S: steal | T: transact (talk/shop) |
-| U: unlock | V: volume | W: wear armor | X: exit ship/horse |
-| Y: yell | Z: ztats | ?: help (keys & counsel) | |
+- **Sosaria, faithfully** — the real 64×64 overworld transcribed from the
+  original geography: every town, castle, dungeon entrance and moongate where
+  it belongs, plus the roaming whirlpool and the Great Earth Serpent.
+- **All eleven professions, all five races** — with the genuine stat caps,
+  spell access and equipment restrictions.
+- **Both spellbooks** — all 32 wizard and cleric spells, from Repond to
+  Zxkuqyb, at the original A–P mana costs.
+- **The full economy** — weapons from dagger to +4 bow, five armor grades,
+  grocers, pubs that trade rumors for tips, healers, thieves' guilds,
+  stables, the Oracle, and Dawn's magic armory.
+- **Seven dungeons, eight levels each** — first-person corridors, torches
+  and dark winds, fountains, gremlins, pit traps, gold, and the four Marks
+  branded by glowing rods.
+- **The whole endgame** — pirate frigates, the whirlpool to Ambrosia, shrine
+  cards, EVOCARE, exotic arms dug from unmarked isles, and the card sequence
+  that ends Exodus. It has been played to the victory screen.
+- **Period presentation** — 368×240 virtual screen, two-frame tile animation,
+  moon phases in the status panel, WebAudio bleeps, and death that means it.
 
-Saving: Q on the overworld. The character register (roster) persists separately,
-like the original's disk of player characters.
+## Under the hood
 
-## Project notes
+There is deliberately little machinery — the entire game is readable in an
+afternoon:
 
-- `src/engine/` — canvas screen, hand-drawn 8×8 font, 16×16 tile art engine, input, saves.
-- `src/data/` — the 64×64 Sosaria map (transcribed from the original geography),
-  tiles, towns, dungeons, monsters, spells, items.
-- `src/game/` — the mode stack: title, party organizer, overworld, towns, shops,
-  tactical combat, first-person dungeons, magic, endgame.
-- `docs/REFERENCE.md` — the research bible of original-game facts this clone follows.
-- `reference/` — fan-documentation research materials (not shipped/needed to play).
+- `src/engine/` — a canvas "terminal": palette, hand-drawn 8×8 font, 16×16
+  tiles compiled from text art, input, localStorage saves. ~600 lines.
+- `src/data/` — the game as data: maps as ASCII grids (one char = one tile),
+  monsters, spells, items, towns and dungeons as plain objects.
+- `src/game/` — a stack of modes (title, overworld, town, combat, dungeon,
+  shops, endgame), each ~a screen of logic with `draw()` and `onKey()`.
+- No dependencies, no bundler, no transpiler. ES modules served as-is.
 
-Fidelity: geography, quest structure, spells, items, races/classes and the
-moongate system follow the 1983 original closely; town and dungeon interiors
-are compact structurally-faithful recreations rather than tile-perfect copies.
+The Sosaria map was recovered by color-classifying a fan-made map image
+tile-by-tile, then hand-patching; the process and all game-data research are
+documented in [`docs/REFERENCE.md`](docs/REFERENCE.md). Town and dungeon
+interiors are compact, structurally faithful recreations rather than
+tile-perfect copies — the right shops in the right towns, the right Marks in
+the right depths.
+
+## The quest (spoilers)
+
+<details>
+<summary>How to destroy Exodus</summary>
+
+1. Level with Lord British; past level five he requires the **Mark of Kings**.
+2. Earn the four Marks at glowing rods deep in the dungeons: **Kings, Fire,
+   Force, Snake** — bring torches.
+3. Take a frigate from pirates. Sail into the **whirlpool**: Ambrosia. OFFER
+   gold at the four shrines for stats; SEARCH them for the cards of **Love,
+   Sol, Moons and Death**.
+4. PRAY at the **Circle of Light in Yew** for the word **EVOCARE**.
+5. DIG up the **exotic weapons** (isle near Fawn) and **exotic armour**
+   (isle east of Grey). Nothing less will bite in the final halls.
+6. When both moons are dark, the town of **Dawn** rises in the great forest —
+   8 west, 35 south of the castle — selling the finest arms in Sosaria.
+7. Sail to the **Isle of Fire**. YELL the word at the Serpent. Cross the lava
+   with the Mark of Fire, the fields with the Mark of Force.
+8. At the machine, INSERT the cards: **LOVE, SOL, MOONS, DEATH.**
+   (The Time Lord, at the bottom of the moongate-locked Dungeon of Time,
+   will tell you as much.) Mistakes are punished biblically.
+
+</details>
+
+## Legal
+
+This is a non-commercial fan tribute, built for the love of a 42-year-old
+masterpiece. *Ultima* is a trademark of Electronic Arts; this project is not
+affiliated with or endorsed by EA or the original creators. It contains **no
+code, assets, maps, or data from the original game** — everything was
+authored from scratch, informed by publicly available fan documentation.
+The `reference/` directory holds research material from
+[StrategyWiki](https://strategywiki.org/wiki/Ultima_III:_Exodus)
+(CC-BY-SA), used during development only and not part of the game.
+
+Deepest respect to Richard Garriott and Origin Systems, who built the future
+on an Apple II.
+
+---
+
+*Built from scratch with [Claude Code](https://claude.com/claude-code).
+1983 forever.*
