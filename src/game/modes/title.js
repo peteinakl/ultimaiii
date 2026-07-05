@@ -43,9 +43,10 @@ export class TitleMode {
       s.centerText('X) FORGET THE OLD SAVE', 172, 11);
     }
     if (this.notice) {
-      this.notice.split('\n').forEach((line, i) => s.centerText(line, 192 + i * 10, 10));
+      this.notice.split('\n').forEach((line, i) => s.centerText(line, 188 + i * 10, 10));
     }
-    s.centerText('A TRIBUTE BUILT FROM SCRATCH. 1983 FOREVER.', 220, 11);
+    s.centerText('?) KEYS & COUNSEL', 208, 12);
+    s.centerText('A TRIBUTE BUILT FROM SCRATCH. 1983 FOREVER.', 222, 11);
   }
 
   onKey(key) {

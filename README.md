@@ -45,7 +45,7 @@ Classic single-keystroke commands:
 | M: modify order | N: negate time | O: other (PRAY/BRIBE/DIG/SEARCH/OFFER/INSERT) | P: peer at gem |
 | Q: quit & save | R: ready weapon | S: steal | T: transact (talk/shop) |
 | U: unlock | V: volume | W: wear armor | X: exit ship/horse |
-| Y: yell | Z: ztats | | |
+| Y: yell | Z: ztats | ?: help (keys & counsel) | |
 
 Saving: Q on the overworld. The character register (roster) persists separately,
 like the original's disk of player characters.

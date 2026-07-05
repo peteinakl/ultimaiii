@@ -3,6 +3,7 @@ import { Screen } from './engine/screen.js';
 import { initTiles } from './engine/tiles.js';
 import { initInput } from './engine/input.js';
 import { TitleMode } from './game/modes/title.js';
+import { HelpMode } from './game/modes/help.js';
 
 class Game {
   constructor(canvas) {
@@ -21,7 +22,14 @@ class Game {
 
   log(msg) { this.screen.log(msg); }
 
-  onKey(key, raw) { this.mode?.onKey(key, raw); }
+  onKey(key, raw) {
+    // the sage's scroll opens from anywhere
+    if (key === '?' && !(this.mode instanceof HelpMode)) {
+      this.pushMode(new HelpMode(this));
+      return;
+    }
+    this.mode?.onKey(key, raw);
+  }
 
   run() {
     const step = (t) => {

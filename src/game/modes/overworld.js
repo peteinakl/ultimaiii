@@ -32,7 +32,7 @@ export class OverworldMode {
   }
 
   enter() {
-    this.game.log('JOURNEY ONWARD!');
+    this.game.log('JOURNEY ONWARD! (? FOR KEYS & COUNSEL)');
   }
 
   get st() { return this.game.state; }
