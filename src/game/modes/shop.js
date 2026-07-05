@@ -115,12 +115,12 @@ export class ShopMode {
     }
 
     // party gold footer
+    if (this.prompted) s.text(this.prompted, 40, 138, 7);
     let fy = 150;
     this.members.forEach((m, i) => {
       s.text(`${i + 1}) ${m.name.slice(0, 10).padEnd(10)} ${String(m.gold).padStart(5)} GP  LV${m.level} XP${m.xp}`, 40, fy, 12);
       fy += 9;
     });
-    if (this.prompted) s.text(this.prompted, 40, 200, 7);
     s.drawConsole(this.game.blink);
   }
 

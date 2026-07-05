@@ -9,7 +9,8 @@ export const SCREEN_H = 240;
 // regions
 export const VIEW = { x: 8, y: 8, tiles: 11, w: 176, h: 176 };
 export const PANEL = { x: 192, y: 8, w: 168, h: 176 };
-export const CONSOLE = { x: 8, y: 192, w: 352, lines: 5 };
+// 4 history lines plus a fixed prompt row keeps everything inside the border
+export const CONSOLE = { x: 8, y: 192, w: 352, lines: 4 };
 
 export class Screen {
   constructor(canvas) {
@@ -77,9 +78,10 @@ export class Screen {
     for (let i = 0; i < n; i++) {
       this.text(this.lines[i], CONSOLE.x, CONSOLE.y + i * 8, 1);
     }
+    // the prompt/echo row lives on a fixed line below the history
     if (this.inputEcho !== null) {
       const cursor = blink ? '_' : ' ';
-      this.text(this.inputEcho + cursor, CONSOLE.x, CONSOLE.y + n * 8, 7);
+      this.text(this.inputEcho + cursor, CONSOLE.x, CONSOLE.y + CONSOLE.lines * 8, 7);
     }
   }
 }

@@ -305,6 +305,10 @@ export class OverworldMode {
       this.swallowedByWhirlpool();
       return;
     }
+    const locHere = locationAt(nx, ny);
+    if (locHere && !(locHere.hidden && !this.dawnVisible())) {
+      this.game.log(`${locHere.name} - E)NTER`);
+    }
     if (terr.name === 'lava') {
       for (const m of livingMembers(st)) {
         if (!m.marks.fire) this.hurt(m, 25);
