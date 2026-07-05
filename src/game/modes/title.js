@@ -42,7 +42,9 @@ export class TitleMode {
       s.centerText('C) CONTINUE THY QUEST', 160, 7);
       s.centerText('X) FORGET THE OLD SAVE', 172, 11);
     }
-    if (this.notice) s.centerText(this.notice, 196, 10);
+    if (this.notice) {
+      this.notice.split('\n').forEach((line, i) => s.centerText(line, 192 + i * 10, 10));
+    }
     s.centerText('A TRIBUTE BUILT FROM SCRATCH. 1983 FOREVER.', 220, 11);
   }
 
@@ -59,7 +61,7 @@ export class TitleMode {
       // going out short-handed is legal but rarely wise — ask twice
       if (reg.party.length < 4 && !this.soloWarned) {
         this.soloWarned = true;
-        this.notice = `ONLY ${reg.party.length} STAND READY! J AGAIN TO GO, O TO ADD MORE.`;
+        this.notice = `ONLY ${reg.party.length} STAND READY!\nJ AGAIN TO GO - O TO ADD MORE`;
         return;
       }
       g.state = newGameState(partyMembers(reg));

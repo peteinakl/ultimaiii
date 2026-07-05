@@ -56,8 +56,9 @@ export class OrganizeMode {
       this.reg.chars.forEach((ch, i) => {
         const y = 30 + i * 9;
         const sel = (this.view !== 'register') && i === this.cursor;
-        const pickedHere = this.view === 'form' && this.picked.includes(i);
-        s.text(`${sel ? '>' : ' '}${pickedHere ? '*' : ' '}${this.charLine(ch, i)}`, 24, y, sel ? 7 : 1);
+        const pickPos = this.view === 'form' ? this.picked.indexOf(i) : -1;
+        const marker = pickPos >= 0 ? String(pickPos + 1) : ' ';
+        s.text(`${sel ? '>' : ' '}${marker}${this.charLine(ch, i)}`, 24, y, sel ? 7 : pickPos >= 0 ? 5 : 1);
       });
       if (this.view === 'form') {
         s.text(`PICKED: ${this.picked.length}/4`, 260, 30, 5);
@@ -96,13 +97,15 @@ export class OrganizeMode {
     if (this.view === 'form') {
       if (key === 'SPACE') {
         const i = this.cursor;
-        if (this.reg.party.includes(i)) return; // already in a sealed party
         const at = this.picked.indexOf(i);
         if (at >= 0) this.picked.splice(at, 1);
         else if (this.picked.length < 4 && this.reg.chars[i].status !== 'D' && this.reg.chars[i].status !== 'A') {
           this.picked.push(i);
         }
       } else if (key === 'ENTER' && this.picked.length > 0) {
+        // sealing a new band dissolves the old one, banking its progress first
+        const save = loadGame();
+        disperseParty(this.reg, save?.party?.members);
         this.reg.party = [...this.picked];
         saveRegister(this.reg);
         this.picked = [];
